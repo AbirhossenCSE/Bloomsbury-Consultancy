@@ -25,20 +25,20 @@
     }
   });
 
-  const approach = document.querySelector('.approach-editorial');
-  if (approach) {
+  const animatedSections = document.querySelectorAll('.approach-editorial, .mock-services');
+  if (animatedSections.length > 0) {
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
-            approach.classList.add('is-visible');
+            entry.target.classList.add('is-visible');
             observer.unobserve(entry.target);
           }
         });
       }, { threshold: 0.15 });
-      observer.observe(approach);
+      animatedSections.forEach(el => observer.observe(el));
     } else {
-      approach.classList.add('is-visible');
+      animatedSections.forEach(el => el.classList.add('is-visible'));
     }
   }
 })();
