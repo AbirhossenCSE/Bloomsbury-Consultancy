@@ -25,7 +25,7 @@
     }
   });
 
-  const animatedSections = document.querySelectorAll('.approach-editorial, .mock-services');
+  const animatedSections = document.querySelectorAll('.approach-editorial, .audience, .mock-services, .homepage-faith, .homepage-founder, .closing-cta, footer');
   if (animatedSections.length > 0) {
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
@@ -35,7 +35,7 @@
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      }, { threshold: 0.04, rootMargin: '0px 0px -20px 0px' });
       animatedSections.forEach(el => observer.observe(el));
     } else {
       animatedSections.forEach(el => el.classList.add('is-visible'));
