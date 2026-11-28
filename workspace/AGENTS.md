@@ -47,3 +47,8 @@ Always read and follow `BRAND_GUIDELINES.md` (and `public/assets/site.css`) befo
 - **Colors:** `--night` (`#11191e`), `--paper` (`#f6f4f0`), `--stone` (`#edeae4`), `--gold` (`#b59b6e`), `--label-ink` (`#806438`), `--ink` (`#202526`), `--muted` (`#4f5a62`), `--line` (`#dcd7ce`), `--copy-on-dark` (`#d8d9d4`), Faith card `--faith-card` (`#faf7ef`) / `--faith-border` (`#d9cdbb`).
 - **Typography:** Headings `"Playfair Display", Georgia, serif` (`400`); Body/UI `Inter, Arial, sans-serif` (`400/500/600/700`), base `15px`.
 - **Identity:** Bloomsbury Consultancy (London, UK, `en-GB`, Founder Rawaid Khan) — discreet, founder-led editorial layout with sharp `0` border-radius buttons/cards, `1px` hairline borders, numbered uppercase eyebrows, and alternating `--paper`/`--night` bands.
+- **Design Inspiration Benchmarks (User Selected):** Follow Section 5 of `BRAND_GUIDELINES.md` modeled on Elysian Retreat, Velora Sanctuaries, Noble Haven Resorts, and Aurelia Retreats:
+  - Exact left grid alignment with navbar logo (`max(36px, calc((100% - 1320px) / 2))`).
+  - Tight vertical rhythm (no dead space between heading and copy; zero bottom space under full-bleed images).
+  - Subtle, silky entrance animations (`opacity` + `translateY(24px)` reveals).
+  - Minimalist 1px hairline bordered cards and elegant tracked uppercase tags.

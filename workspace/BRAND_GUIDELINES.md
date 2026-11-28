@@ -84,3 +84,35 @@ Use these exact tokens and patterns for all future edits and new pages/sections.
 - **Section Spacing:** `--section-space: 96px` desktop (`46px`–`64px` mobile).
 - **Editorial Aesthetics:** Sharp rectangular corners (`border-radius: 0` on buttons and cards), hairline `1px` borders (`--line` / `rgb(255 255 255 / 25%)`), architectural arches on portrait/monogram photography (`border-start-start-radius` / `border-start-end-radius`), underlined `.quiet-link` CTAs with `1px solid var(--gold)` and trailing `→` arrow.
 - **Navigation Structure:** `Home` (`/`), `About` (`/about-us`), `Services & Fees` (`/services`), `FAQs` (`/faqs`), CTA `Make an enquiry` (`/contact`); Legal pages: `/privacy-notice`, `/website-terms`.
+
+## 5. Luxury Inspiration References & Aesthetic Guidelines (User Curated)
+The user has provided 4 top-tier luxury retreat/sanctuary web design benchmarks (Elysian Retreat, Velora Sanctuaries, Noble Haven Resorts, Aurelia Retreats) to serve as aesthetic benchmarks for all current and future section designs.
+
+### Benchmarks & Core Motifs
+1. **Elysian Retreat (Deep Nocturnal Luxury):**
+   - High-contrast warm photography with atmospheric indoor and architectural lighting.
+   - Elegant dark background (`#0c141a` / `--night`) with gold-tinted serifs and clean hairline grids.
+   - Asymmetrical editorial bento grid: pairing full-height photos with text cards.
+   - Clean category cards with delicate outline icons and tracked uppercase tags (`CURATED EXPERIENCES`).
+
+2. **Velora Sanctuaries (Airy Warm Editorial Paper):**
+   - Warm paper/stone background (`#f6f4f0` / `#edeae4`) with deep ink text (`#11191e`).
+   - Horizontal destination/service cards with compact image framing, serene typography, and quiet `Discover more →` links.
+   - Sophisticated newsletter/enquiry horizontal bar with integrated inputs and warm pill/outline buttons.
+
+3. **Noble Haven Resorts (Warm Heritage & Earth Tones):**
+   - Rich olive/dark slate and ivory bands creating calm visual rhythm.
+   - Horizontal 4-column feature ribbon with delicate line badges (`Mindful Luxury`, `Exceptional Places`, `Authentic Experiences`).
+   - Clean card thumbnails with rounded or sharp corners and right-aligned discreet arrows.
+
+4. **Aurelia Retreats (Quiet European Elegance):**
+   - High-end serif title with periods (`Stay where silence feels luxurious.`).
+   - Multi-column card strips (`Curated Destinations`, `Experiences at a Glance`) with high-contrast text and crisp 1px borders.
+   - Deep wine/slate accent bars for high-intent forms and contact outreach.
+
+### Practical Rules Derived from Inspiration
+- **Grid Alignment:** All text, headings, and card boundaries MUST lock to the navbar logo's left baseline (`max(36px, calc((100% - 1320px) / 2))`).
+- **Vertical Spacing:** No awkward dead space between headers and copy (target `20px`–`28px` margin). Zero bottom gap on full-bleed or arch imagery touching section ends.
+- **Card Styling:** 1px hairline borders (`var(--line)` on light, `rgba(181, 155, 110, 0.25)` on dark), sharp `0` or micro `2px` corners, subtle hover lift (`translateY(-3px)`).
+- **CTA Aesthetic:** Uppercase tracked ghost buttons or underline text links with `→` arrow, transitioning smoothly on hover (`translateX(4px)`).
+- **Entrance Animation:** Subtle, silky entrance reveals (`opacity: 0; transform: translateY(24px)` to `opacity: 1; transform: translateY(0)` with staggered delays `0.1s`–`0.25s`).
