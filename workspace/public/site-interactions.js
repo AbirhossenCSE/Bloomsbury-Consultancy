@@ -24,4 +24,21 @@
       menu.focus();
     }
   });
+
+  const approach = document.querySelector('.approach-editorial');
+  if (approach) {
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            approach.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+      observer.observe(approach);
+    } else {
+      approach.classList.add('is-visible');
+    }
+  }
 })();
