@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Assessment & Written Advice",
+    "fields": [
+      {
+        "label": "Purpose",
+        "value": "An independent view of your options and priorities."
+      },
+      {
+        "label": "What is included",
+        "value": "A focused discussion, review of agreed information, written assessment and follow-up conversation."
+      },
+      {
+        "label": "Timing",
+        "value": "Within five working days of the agreed start date."
+      },
+      {
+        "label": "Fee",
+        "value": "£2,500 fixed fee."
+      },
+      {
+        "label": "Next step",
+        "value": {
+          "href": "/contact?service=assessment",
+          "text": "Enquire about an assessment →"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Practical Advisory Support",
+    "fields": [
+      {
+        "label": "Purpose",
+        "value": "Practical support with a specific matter."
+      },
+      {
+        "label": "What is included",
+        "value": "Agreed tasks, preparation, coordination and implementation."
+      },
+      {
+        "label": "Timing",
+        "value": "A project timetable agreed in writing."
+      },
+      {
+        "label": "Fee",
+        "value": "From £5,000 per project."
+      },
+      {
+        "label": "Next step",
+        "value": {
+          "href": "/contact?service=project",
+          "text": "Discuss practical support →"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Retained Advisory Support",
+    "fields": [
+      {
+        "label": "Purpose",
+        "value": "Continuing advice as your circumstances develop."
+      },
+      {
+        "label": "What is included",
+        "value": "Up to 12 hours per monthly billing period, including fortnightly discussions and telephone and email support."
+      },
+      {
+        "label": "Timing",
+        "value": "Three-month minimum. Contact arrangements and response expectations agreed in advance."
+      },
+      {
+        "label": "Fee",
+        "value": "From £3,500 per month. Three-month minimum. £10,500 at the starting rate."
+      },
+      {
+        "label": "Next step",
+        "value": {
+          "href": "/contact?service=retained",
+          "text": "Discuss retained support →"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+---
+import services from "../content/service-comparison.json";
+
+const caption = "Find the right level of support";
+const rows = services[0].fields.map(({ label }, index) => ({
+  label,
+  values: services.map(({ fields }) => fields[index].value),
+}));
+---
+
+<div class="comparison-scroll" role="region" aria-label="Service comparison" tabindex="0">
+  <table class="comparison-table">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">At a glance</th>
+        {services.map(({ name }) => <th scope="col">{name}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(({ label, values }) => (
+        <tr>
+          <th scope="row">{label}</th>
+          {values.map((value) => (
+            <td>{typeof value === "string" ? value : <a href={value.href}>{value.text}</a>}</td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<div class="comparison-cards" aria-label={caption} role="region">
+  {services.map(({ name, fields }) => (
+    <article class="comparison-card">
+      <h3>{name}</h3>
+      <dl>
+        {fields.map(({ label, value }) => (
+          <div>
+            <dt>{label}</dt>
+            <dd>{typeof value === "string" ? value : <a href={value.href}>{value.text}</a>}</dd>
+          </div>
+        ))}
+      </dl>
+    </article>
+  ))}
+</div>

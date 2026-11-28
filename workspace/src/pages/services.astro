@@ -1,0 +1,9 @@
+---
+import html from "../content/services.html?raw";
+import ServiceComparison from "../components/ServiceComparison.astro";
+
+const [before, after] = html.split("<!-- service-comparison-layout -->");
+---
+<Fragment set:html={before} />
+<ServiceComparison />
+<Fragment set:html={after} />
