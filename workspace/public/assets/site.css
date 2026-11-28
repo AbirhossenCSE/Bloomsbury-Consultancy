@@ -7128,10 +7128,12 @@ body .sitehead {
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
+
 :where([data-page="index"]) body.index .sitehead {
   background: linear-gradient(180deg, rgba(8, 15, 22, 0.88) 0%, rgba(8, 15, 22, 0.42) 70%, rgba(8, 15, 22, 0) 100%);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
+
 body .sitehead.is-scrolled,
 :where([data-page="index"]) body.index .sitehead.is-scrolled {
   background: rgba(11, 19, 26, 0.96) !important;
@@ -7140,6 +7142,7 @@ body .sitehead.is-scrolled,
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
 }
+
 body .sitehead .header-inner,
 :where([data-page="index"]) body.index .sitehead .header-inner {
   width: min(1320px, calc(100% - 72px));
@@ -7148,15 +7151,18 @@ body .sitehead .header-inner,
   min-height: 80px;
   gap: 28px;
 }
+
 body .sitehead.is-scrolled .header-inner,
 :where([data-page="index"]) body.index .sitehead.is-scrolled .header-inner {
   height: 80px;
   min-height: 80px;
 }
+
 body .sitehead .header-inner nav,
 :where([data-page="index"]) body.index .sitehead .header-inner nav {
   gap: clamp(22px, 2.8vw, 38px);
 }
+
 body .sitehead .header-inner nav a,
 :where([data-page="index"]) body.index .sitehead .header-inner nav a {
   position: relative;
@@ -7168,6 +7174,7 @@ body .sitehead .header-inner nav a,
   color: rgba(246, 244, 240, 0.86);
   transition: color 0.22s ease;
 }
+
 body .sitehead .header-inner nav a::after,
 :where([data-page="index"]) body.index .sitehead .header-inner nav a::after {
   content: "";
@@ -7181,6 +7188,7 @@ body .sitehead .header-inner nav a::after,
   transform-origin: left center;
   transition: transform 0.26s ease;
 }
+
 body .sitehead .header-inner nav a:hover,
 body .sitehead .header-inner nav a:focus-visible,
 body .sitehead .header-inner nav a[aria-current="page"],
@@ -7189,6 +7197,7 @@ body .sitehead .header-inner nav a[aria-current="page"],
 :where([data-page="index"]) body.index .sitehead .header-inner nav a[aria-current="page"] {
   color: #f3dfb8;
 }
+
 body .sitehead .header-inner nav a:hover::after,
 body .sitehead .header-inner nav a:focus-visible::after,
 body .sitehead .header-inner nav a[aria-current="page"]::after,
@@ -7197,6 +7206,7 @@ body .sitehead .header-inner nav a[aria-current="page"]::after,
 :where([data-page="index"]) body.index .sitehead .header-inner nav a[aria-current="page"]::after {
   transform: scaleX(1);
 }
+
 body .sitehead .header-enquiry,
 :where([data-page="index"]) body.index .sitehead .header-enquiry {
   display: inline-flex;
@@ -7213,6 +7223,7 @@ body .sitehead .header-enquiry,
   text-transform: uppercase;
   transition: background 0.24s ease, border-color 0.24s ease, color 0.24s ease;
 }
+
 body .sitehead .header-enquiry:hover,
 body .sitehead .header-enquiry:focus-visible,
 :where([data-page="index"]) body.index .sitehead .header-enquiry:hover,
@@ -7237,6 +7248,7 @@ body .sitehead .header-enquiry:focus-visible,
   background-position: center 52%;
   background-size: cover;
 }
+
 :where([data-page="index"]) body.index #main .mock-hero::after {
   content: "";
   position: absolute;
@@ -7248,12 +7260,14 @@ body .sitehead .header-enquiry:focus-visible,
   transform: translateX(-50%);
   pointer-events: none;
 }
+
 :where([data-page="index"]) body.index #main .mock-hero .wrap {
   width: min(1160px, calc(100% - 80px));
   position: relative;
   padding-left: clamp(20px, 2.5vw, 34px);
   border-left: 1px solid rgba(181, 155, 110, 0.48);
 }
+
 :where([data-page="index"]) body.index #main .mock-hero .wrap::before {
   content: "";
   display: block;
@@ -7262,6 +7276,7 @@ body .sitehead .header-enquiry:focus-visible,
   background: var(--gold);
   margin-bottom: 24px;
 }
+
 :where([data-page="index"]) body.index #main .mock-hero h1 {
   max-width: 13.5ch;
   font-size: clamp(3rem, 4.6vw, 4.65rem);
@@ -7270,6 +7285,7 @@ body .sitehead .header-enquiry:focus-visible,
   color: var(--white);
   text-shadow: 0 6px 32px rgba(0, 0, 0, 0.42);
 }
+
 :where([data-page="index"]) body.index #main .mock-hero .hero-detail {
   max-width: 52ch;
   margin: 26px 0 36px;
@@ -7277,10 +7293,12 @@ body .sitehead .header-enquiry:focus-visible,
   line-height: 1.82;
   color: rgba(246, 244, 240, 0.9);
 }
+
 :where([data-page="index"]) body.index #main .mock-hero .mock-actions {
   display: flex;
   align-items: center;
 }
+
 :where([data-page="index"]) body.index #main .mock-hero .quiet-link.hero-link {
   display: inline-flex;
   align-items: center;
@@ -7299,6 +7317,7 @@ body .sitehead .header-enquiry:focus-visible,
   text-transform: uppercase;
   transition: background 0.24s ease, border-color 0.24s ease, color 0.24s ease, transform 0.24s ease;
 }
+
 :where([data-page="index"]) body.index #main .mock-hero .quiet-link.hero-link:hover,
 :where([data-page="index"]) body.index #main .mock-hero .quiet-link.hero-link:focus-visible {
   background: #eee4d1;
@@ -7306,7 +7325,9 @@ body .sitehead .header-enquiry:focus-visible,
   color: var(--night);
   transform: translateY(-2px);
 }
+
 @media (max-width: 760px) {
+
   body .sitehead .header-inner,
   :where([data-page="index"]) body.index .sitehead .header-inner {
     width: calc(100% - 36px);
@@ -7314,11 +7335,13 @@ body .sitehead .header-enquiry:focus-visible,
     min-height: 72px;
     gap: 12px;
   }
+
   body .sitehead.is-scrolled .header-inner,
   :where([data-page="index"]) body.index .sitehead.is-scrolled .header-inner {
     height: 72px;
     min-height: 72px;
   }
+
   body .sitehead .menu,
   :where([data-page="index"]) body.index .sitehead .menu {
     border: 1px solid rgba(238, 228, 209, 0.38);
@@ -7328,6 +7351,7 @@ body .sitehead .header-enquiry:focus-visible,
     text-transform: uppercase;
     background: rgba(17, 25, 30, 0.55);
   }
+
   body .sitehead .header-inner nav,
   :where([data-page="index"]) body.index .sitehead .header-inner nav {
     background: rgba(11, 19, 26, 0.98);
@@ -7336,19 +7360,23 @@ body .sitehead .header-enquiry:focus-visible,
     -webkit-backdrop-filter: blur(18px);
     backdrop-filter: blur(18px);
   }
+
   body .sitehead .header-inner nav a,
   :where([data-page="index"]) body.index .sitehead .header-inner nav a {
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
+
   body .sitehead .header-inner nav a::after,
   :where([data-page="index"]) body.index .sitehead .header-inner nav a::after {
     display: none;
   }
+
   body .sitehead .header-inner nav .mobile-contact,
   :where([data-page="index"]) body.index .sitehead .header-inner nav .mobile-contact {
     border-bottom: 0;
     color: #e5cc95;
   }
+
   :where([data-page="index"]) body.index #main .mock-hero {
     min-height: 100svh;
     padding: 124px 0 84px;
@@ -7357,16 +7385,20 @@ body .sitehead .header-enquiry:focus-visible,
       linear-gradient(180deg, rgba(7, 15, 22, 0.72) 0%, rgba(7, 15, 22, 0.64) 55%, #11191e 100%),
       url(https://static.wixstatic.com/media/a09fd9_db939aeef7e9449cb227cec6306e057e~mv2.png/v1/fill/w_1774,h_887,al_c,q_85,enc_avif/bloomsbury-photography.avif);
   }
+
   :where([data-page="index"]) body.index #main .mock-hero .wrap {
     width: calc(100% - 40px);
     padding-left: 18px;
   }
+
   :where([data-page="index"]) body.index #main .mock-hero h1 {
     font-size: clamp(2.25rem, 8.8vw, 3.2rem);
   }
+
   :where([data-page="index"]) body.index #main .mock-hero .hero-detail {
     margin: 20px 0 28px;
   }
+
   :where([data-page="index"]) body.index #main .mock-hero .quiet-link.hero-link {
     padding: 13px 20px;
   }
