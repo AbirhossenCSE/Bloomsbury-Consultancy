@@ -3,21 +3,25 @@
   const menu = document.querySelector('.menu');
   let queued = false;
   const updateHeader = () => {
-    header?.classList.toggle('is-scrolled', scrollY > 48);
+    const isScrolled = (window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0) > 24;
+    header?.classList.toggle('is-scrolled', isScrolled);
     queued = false;
   };
   updateHeader();
-  addEventListener('scroll', () => {
-    if (!queued) { queued = true; requestAnimationFrame(updateHeader); }
+  window.addEventListener('scroll', () => {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(updateHeader);
+    }
   }, { passive: true });
   const closeMenu = () => menu?.setAttribute('aria-expanded', 'false');
   document.querySelector('#nav')?.addEventListener('click', event => {
     if (event.target.closest('a')) closeMenu();
   });
-  addEventListener('keydown', event => {
+  window.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') {
-      closeMenu(); menu.focus();
+      closeMenu();
+      menu.focus();
     }
   });
-
 })();
