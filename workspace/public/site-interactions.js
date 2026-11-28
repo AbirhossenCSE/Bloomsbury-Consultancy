@@ -25,7 +25,7 @@
     }
   });
 
-  const animatedSections = document.querySelectorAll('.approach-editorial, .audience, .mock-services, .homepage-faith, .homepage-founder, .closing-cta, footer');
+  const animatedSections = document.querySelectorAll('.approach-editorial, .audience, .mock-services, .homepage-faith, .homepage-founder, .closing-cta, footer, .contact-hero, .contact-studio');
   if (animatedSections.length > 0) {
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
