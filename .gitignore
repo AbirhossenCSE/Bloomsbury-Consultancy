@@ -1,0 +1,16 @@
+# Workspace build outputs, dependencies, and secrets
+workspace/node_modules/
+workspace/dist/
+workspace/.wix/
+workspace/.wrangler/
+workspace/.astro/
+workspace/.env
+workspace/.env.*
+workspace/npm-install.log
+
+# Temporary pre-restore safety dumps
+backup/pre-restore/
+
+# OS & editor files
+.DS_Store
+Thumbs.db

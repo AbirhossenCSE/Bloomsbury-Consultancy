@@ -1,0 +1,17 @@
+{
+  "siteName": "Bloomsbury Consultancy Headless",
+  "siteId": "8158036e-7ca5-4e9f-b13c-14952cc32c20",
+  "appId": "ef761637-487d-4bc7-b430-b337520bfa81",
+  "liveUrl": "https://www.bloomsburyconsultancy.com/",
+  "dashboardUrl": "https://manage.wix.com/dashboard/8158036e-7ca5-4e9f-b13c-14952cc32c20",
+  "revision": {
+    "id": "b17642bfc6d589e5080324c1fe1e6ef3f626bca0",
+    "description": "Release · build d550be7c-4d5a-4996-801a-719e834a25a5",
+    "creationTime": "2026-11-27T13:58:49Z",
+    "branchName": "main"
+  },
+  "archiveFile": "original-release-b17642bf.zip",
+  "originalCodeDir": "original-code",
+  "fileCount": 68,
+  "downloadedAt": "2026-11-28T10:23:32+06:00"
+}
